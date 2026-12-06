@@ -4,9 +4,13 @@
 </p>
 
 <p align="center">
-  <img src="https://gitskins.com/api/medinecntl/repo-galaxy" alt="Repo Galaxy" />
+  <img src="https://github-readme-stats.vercel.app/api?username=medinecntl&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=medinecntl&layout=compact&theme=tokyonight" alt="Top Languages" />
 </p>
 
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=medinecntl&theme=tokyonight" alt="GitHub Streak" />
+</p>
 <p align="center">
   <img src="https://gitskins.com/api/medinecntl/brightest-stars" alt="Brightest Stars" />
 </p>
