@@ -1,4 +1,7 @@
 ## Hi there 👋
+<p align="center">
+  <img src="./balina.svg" alt="Okyanus Piksel Balina" width="100%" />
+</p>
 
 <!--
 **medinecntl/medinecntl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
