@@ -3,6 +3,17 @@
   <img src="./balina.svg" alt="Okyanus Piksel Balina" width="100%" />
 </p>
 
+<p align="center">
+  <img src="https://gitskins.com/api/medinecntl/repo-galaxy" alt="Repo Galaxy" />
+</p>
+
+<p align="center">
+  <img src="https://gitskins.com/api/medinecntl/brightest-stars" alt="Brightest Stars" />
+</p>
+<p align="center">
+  <img src="./balina.svg" alt="Okyanus Piksel Balina" width="100%" />
+</p>
+
 <!--
 **medinecntl/medinecntl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
